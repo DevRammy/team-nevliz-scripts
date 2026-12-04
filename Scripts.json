@@ -1,0 +1,14 @@
+{
+  "Scripts": [
+    {
+      "Name": "Nevliz Hub - Brookhaven",
+      "icon": "https://cdn-icons-png.flaticon.com/512/2666/2666511.png",
+      "get": "loadstring(game:HttpGet(\"https://scriptblox.com/raw/Brookhaven-RP-NEVLIZ-HUB-237498\"))()"
+    },
+    {
+      "Name": "Nevliz Universal",
+      "icon": "https://cdn-icons-png.flaticon.com/512/2666/2666511.png",
+      "get": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/DevRammy/Nevliz-universal/refs/heads/main/Universal\"))()"
+    }
+  ]
+}
